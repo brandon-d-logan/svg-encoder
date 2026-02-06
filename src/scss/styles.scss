@@ -121,25 +121,6 @@ DD {
   clear: both;
 }
 
-.langs {
-  position: absolute;
-  top: 0;
-  right: 0;
-  margin: auto;
-  display: flex;
-  list-style-type: none;
-
-  A:not([href]) {
-    font-weight: bold;
-    color: inherit;
-  }
-}
-
-.langs__item {
-  & + & {
-    margin-left: .5rem;
-  }
-}
 
 .footer {
   position: relative;
@@ -178,6 +159,27 @@ DD {
   border: 0;
   color: inherit;
   cursor: default;
+}
+
+.css-options {
+  width: 100%;
+  margin-bottom: .5em;
+}
+
+.css-options__label {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 14px;
+  color: steelblue;
+}
+
+.css-options__input {
+  margin-right: 5px;
+}
+
+.css-options__text {
+  line-height: 1;
 }
 
 .expander {
